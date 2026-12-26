@@ -1,0 +1,54 @@
+[
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz", "hint": "us2", 
+    "filter_names": [
+      "beIN Sports USA HD", "ESPN2 HD", "HBO (Pacific)", "HBO2 (Pacific)", "Cinemax (Pacific)", "Cinemax HD", "Fox News Channel HD", "ACC Network", 
+      "FS1 Fox Sports 1 HD", "FS2 Fox Sports 2 HD", "The Discovery Channel HD (Pacific)", "Discovery Channel HD", "Discovery Life Channel", "UNIVERSO HD",
+      "CNBC HD", "Fight Network", "Tennis Channel HD", "ESPN Deportes HD", "ESPNEWS HD", "ESPN HD", "ESPNU HD", "CBS Sports Network HD", "Fox Soccer Plus HD",
+      "Fox Deportes HD", "NHL Network HD", "NFL Network HD", "NFL RedZone HD", "NBA TV HD", "MLB Network HD", "Golf Channel HD", 
+      "WWE Network", "Willow Xtra", "Willow Cricket HD", "World Fishing Network HD (US)", "CNN International", "WWE Network", "Willow Xtra"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz", "hint": "uk1", 
+    "filter_names": [
+      "ITV1 HD", "ITV2 HD", "ITV3 HD", "ITV4 HD", "BBC NEWS HD", "MUTV HD", "LFCTV HD", "Racing TV", 
+      "BBC Two HD", "BBC Three HD", "BBC Four HD", "BBC One Lon HD", "Sky Comedy HD", "Sky Family HD", "Sky Action HD", "SkyAnimationHD",
+      "SkySp ActionHD", "SkySp Mix HD", "SkySp News HD", "SkySp Cricket", "SkySp Tennis HD", "SkySp F1 HD", "SkySp Golf", "SkySp Racing", "SkySp+", 
+      "Cartoon Netwrk", "Tiny Pop", "POP"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz", "hint": "za1", 
+    "filter_names": [
+      "SS La Liga", "SS Premier League", "SS Football", "CRICKET", "RUGBY", "TENNIS"
+    ] },
+   { "url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz", "hint": "india", 
+    "filter_names": [
+      "Cartoon Network HD+"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz", "hint": "nl1", 
+    "filter_names": [
+      "NPO 1"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz", "hint": "mx1", 
+    "filter_names": [
+      "Canal 5 de México (XHGC)"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz", "hint": "canada", 
+    "filter_names": [
+      "A and E Canada HD", "Rai Italia", "CFJC"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz", "hint": "australia", 
+    "filter_names": [
+      "ABC Entertains Sydney", "ABC Family Sydney"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz", "hint": "argentina", "override_tz": "+0000"},
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz", "hint": "arabic", 
+    "filter_names": [
+      "MBC Action", "MBC 2"
+    ] },
+  { "url": "https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz", "hint": "sa", 
+    "filter_names": [
+      "EN: MBC MAX"
+    ] },
+  { "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml", "hint": "uk", 
+    "filter_names": [
+      "Virgin Media One", "Virgin Media Two", "Virgin Media Three", "Virgin Media Four", "GREAT! movies"
+    ] }
+]
