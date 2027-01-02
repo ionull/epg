@@ -1,0 +1,37 @@
+name: Merge EPG - ripper
+
+on:
+  schedule:
+    - cron: '1 */6 * * *'   # Every 3 hours
+  workflow_dispatch:        # Allow manual trigger
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Merge EPG
+        uses: ./epg-merger
+        with:
+          output: parts/ripper.xml
+          config: epg-merger/config-ripper.json
+
+      - name: Commit merged.xml
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git pull
+          git add parts/ripper.xml.gz
+          git diff --cached --quiet || git commit -m "Update merged EPG file [auto]"
+          git push
